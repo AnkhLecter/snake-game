@@ -4,7 +4,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const root = path.dirname(fileURLToPath(import.meta.url));
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const engineMatch = html.match(/<script id="snake-engine">([\s\S]*?)<\/script>/);
 assert.ok(engineMatch, 'index.html should contain the inline snake-engine script');
