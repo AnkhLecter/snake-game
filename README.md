@@ -6,7 +6,7 @@
 
 [在线试玩](https://ankhlecter.github.io/snake-game/) · [查看源码](https://github.com/AnkhLecter/snake-game) · [报告问题](https://github.com/AnkhLecter/snake-game/issues)
 
-![蛇行游戏界面](docs/screenshot.webp)
+![蛇行游戏界面](screenshot.webp)
 
 </div>
 
@@ -58,7 +58,7 @@ python -m http.server 8000
 引擎测试只依赖 Node.js 自带的模块（Node.js 18+），不需要 `npm install`：
 
 ```bash
-node tests/engine.test.mjs
+node engine.test.mjs
 ```
 
 测试覆盖初始状态、移动与增长、转向缓冲、长度与升级、撞墙、撞到自己、允许进入即将腾空的尾格、暂停/恢复、通关、食物生成边界，以及页面结构的离线和可访问性约束。
@@ -68,13 +68,12 @@ node tests/engine.test.mjs
 ```text
 .
 ├── index.html              # 完整游戏（结构、样式、引擎、界面与音效）
-├── tests/
-│   └── engine.test.mjs     # 零依赖的引擎与页面检查
-├── docs/
-│   └── screenshot.webp     # README 预览图
+├── engine.test.mjs         # 零依赖的引擎与页面检查
+├── screenshot.webp         # README 预览图
 ├── LICENSE                 # MIT License
 ├── README.md
-└── .gitignore
+├── .gitignore
+└── .nojekyll
 ```
 
 ## 实现小记
